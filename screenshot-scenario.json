@@ -1,0 +1,75 @@
+{
+  "_canvas": "tapFrac is [x / screenWidth, yFromTop / screenHeight]. The CanvasScaler matches on HEIGHT at 1080x2400, so the canvas is exactly 2400 units tall on every device and exactly 1080x2400 on the capture phone, which uba-screenshot forces to 1080x2400. Every coordinate below is therefore the control own canvas position divided by those two numbers, derived from the layout constants in the shipped C# rather than estimated from a picture.",
+  "_walk": "Chamber one is the teaching court and its scramble is one undone tap on each top-row dial, so the three taps at steps 3 to 5 ARE its unique optimal solution - proved on 400 attempts by the headless harness, which also replays this exact walk and comes back sealed in 3 of 7 moves, both wards struck, three crowns. Taps commute, so the order of the three does not matter. Each of them turns three dials at once, so no two frames repeat; step 5 seals the court and wakes the door, steps 6 and 7 strike the wards in the fixed left-to-right key order of the teaching band, and step 7 opens the door onto the result card.",
+  "_safety": "If a tap ever misses, the Court Herald turns one dial along the optimal line after 26 seconds of silence and then every 12, so the board keeps moving instead of freezing - and it never fires inside these waits.",
+  "steps": [
+    {
+      "waitLoader": true,
+      "wait": 2.4,
+      "shot": "01_MenuScreen"
+    },
+    {
+      "tapFrac": [
+        0.5,
+        0.5067
+      ],
+      "label": "PLAY",
+      "wait": 3.2,
+      "shot": "02_GameScreen_Idle"
+    },
+    {
+      "tapFrac": [
+        0.2267,
+        0.516
+      ],
+      "label": "DIAL_TOP_LEFT",
+      "wait": 1.8,
+      "shot": "03_GameScreen_Linked"
+    },
+    {
+      "tapFrac": [
+        0.5,
+        0.516
+      ],
+      "label": "DIAL_TOP_CENTRE",
+      "wait": 1.8,
+      "shot": "04_GameScreen_SealHalfLit"
+    },
+    {
+      "tapFrac": [
+        0.7733,
+        0.516
+      ],
+      "label": "DIAL_TOP_RIGHT",
+      "wait": 2.2,
+      "shot": "05_GameScreen_WardsLit"
+    },
+    {
+      "tapFrac": [
+        0.4093,
+        0.18
+      ],
+      "label": "WARD_ONE",
+      "wait": 1.8,
+      "shot": "06_GameScreen_FirstWardStruck"
+    },
+    {
+      "tapFrac": [
+        0.5907,
+        0.18
+      ],
+      "label": "WARD_TWO",
+      "wait": 3.4,
+      "shot": "07_ChamberOpened_Result"
+    },
+    {
+      "tapFrac": [
+        0.5,
+        0.5067
+      ],
+      "label": "NEXT CHAMBER",
+      "wait": 2.8,
+      "shot": "08_GameScreen_ChamberTwo"
+    }
+  ]
+}
